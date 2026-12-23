@@ -322,6 +322,12 @@ img { max-width: 100%; display: block; }
     border-bottom: 1px solid var(--border);
 }
 
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
 .project-content { padding: 1.5rem; }
 .project-content h3 { font-size: 1.25rem; color: var(--dark); margin-bottom: 0.75rem; }
 .project-content p { font-size: 0.95rem; color: var(--text-light); margin-bottom: 1rem; }
